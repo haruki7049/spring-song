@@ -5,7 +5,7 @@ pub fn gen(
     comptime T: type,
     allocator: std.mem.Allocator,
     length: usize,
-    waves: []const ?lightmix.Wave(T),
+    waves: []?lightmix.Wave(T),
     sample_rate: u32,
     channels: u16,
 ) anyerror!lightmix.Wave(T) {
